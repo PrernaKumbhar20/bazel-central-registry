@@ -15,6 +15,6 @@ http_archive = use_repo_rule("@bazel_tools//tools/build_defs/repo:http.bzl", "ht
 
 http_archive(
     name = "openssl-generated-overlay",
-    integrity = "sha256-fXZ0Cr/DKjm29wLDqlmqKr2XnXMbWMjGYuVnsuVxWdA=",
-    url = "https://github.com/raccoons-build/bazel-openssl-cc/releases/download/3.3.1.bcr.1/bazel-openssl-cc-3.3.1.bcr.1.tar.gz",
+    integrity = "sha256-j7VELNU0kwcuH8kWD1aCZkQLTad88Y1N+1mo/JaQVJo=",
+    url = "http://10.20.186.132:8000/openssl/bazel-openssl-cc-3.3.1.bcr.1.tar.gz",
 )
